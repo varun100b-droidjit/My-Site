@@ -1,0 +1,6 @@
+{
+  "name": "Haier Support",
+  "description": "Premium, mobile-first landing page for Haier AC Support and HaiSmart app integration, featuring direct support resources, product guides, and video tutorials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
